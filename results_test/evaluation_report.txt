@@ -1,0 +1,14 @@
+Satellite IR Image Enhancement & Colorization Evaluation Report
+==============================================================
+Average Inference Latency: 357.87 ms per 512x512 tile
+Average Throughput: 2.79 tiles/second
+
+Raw Colorization Model:
+  PSNR: 11.23 dB
+  SSIM: 0.6717
+  FID:  421.83
+
+Guarded Colorization (With Physics Post-Processing):
+  PSNR: 11.23 dB
+  SSIM: 0.6717
+  FID:  421.83
